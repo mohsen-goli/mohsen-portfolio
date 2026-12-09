@@ -5,6 +5,7 @@ import todoReact from "../assets/projects/todo-react.jpg";
 import weather from "../assets/projects/weather.jpg";
 import rosaStoreV2 from "../assets/projects/rosa-store.jpg";
 import rosaAdminV2 from "../assets/projects/rosa-admin.jpg";
+import theArchive from "../assets/projects/the-archive.png";
 
 export type ProjectCategory = "react" | "js" | "css";
 
@@ -45,6 +46,19 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    id: "the-archive",
+    title: "THE ARCHIVE",
+    description: {
+      fa: "کتابخانه دیجیتال تعاملی با قفسه سه‌بعدی، طراحی اختصاصی جلد کتاب‌ها و تجربه‌ای پویا و واکنش‌گرا.",
+      en: "An interactive digital library featuring a 3D bookshelf, custom book artwork, animated book details, and responsive navigation.",
+    },
+    image: theArchive,
+    tech: ["React", "TypeScript", "Vite", "Tailwind CSS", "CSS 3D"],
+    demo: "https://the-archive-iota.vercel.app/",
+    github: "https://github.com/mohsen-goli/the-archive",
+    category: "react",
+    featured: true,
+  },  {
     id: "neginbox",
     title: "NeginBox",
     description: {
