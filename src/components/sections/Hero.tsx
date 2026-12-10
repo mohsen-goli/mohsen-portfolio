@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, ChevronDown } from "lucide-react";
 import { FaGithub, FaLinkedin, FaTelegram } from "react-icons/fa";
-import profileImg from "../../assets/profile.jpg";
+import developerSetupImg from "../../assets/developer-setup.webp";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -130,23 +130,17 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="relative flex justify-center md:justify-end"
         >
-          {/* حلقه‌های تزئینی */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-72 h-72 md:w-80 md:h-80 rounded-full border border-accent/20 animate-float" />
-            <div
-              className="absolute w-80 h-80 md:w-96 md:h-96 rounded-full border border-accent/10 animate-float"
-              style={{ animationDelay: "1s" }}
-            />
-          </div>
+          {/* هاله‌ی نور پشت تصویر */}
+          <div className="absolute inset-6 rounded-3xl bg-gradient-to-br from-accent to-accent-hover blur-3xl opacity-30" />
 
-          {/* عکس */}
-          <div className="relative animate-float">
-            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-accent to-accent-hover blur-2xl opacity-40" />
+          {/* تصویر محیط کاری */}
+          <div className="relative w-full max-w-[520px] animate-float">
+            <div className="absolute -inset-3 rounded-3xl border border-accent/20 rotate-2" />
             <img
-              src={profileImg}
-              alt="Mohsen Golzad"
-              className="relative w-56 h-56 md:w-72 md:h-72 rounded-full object-cover
-                         border-2 border-accent/30 shadow-2xl"
+              src={developerSetupImg}
+              alt="Mohsen Golzad working at his desktop setup"
+              className="relative w-full aspect-[4/5] md:aspect-[5/4] rounded-2xl object-cover
+                         border border-accent/30 shadow-2xl"
             />
           </div>
         </motion.div>
