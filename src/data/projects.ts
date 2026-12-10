@@ -35,7 +35,7 @@ export const projects: Project[] = [
       fa: "تجربه فروشگاه آنلاین پوشاک مردانه با ویترین تعاملی، انتخاب محصولات و رنگ‌بندی، و جلوه‌های بصری سه‌بعدی.",
       en: "A luxury menswear e-commerce experience featuring an interactive virtual showroom, product browsing, color variants, and immersive 3D visuals.",
     },
-    image: "https://raw.githubusercontent.com/mohsen-goli/maison/main/src/assets/images/showroom_architectural_interior_1796894735362.jpg",
+    image: "/maison-showroom.webp",
     tech: ["React", "TypeScript", "Vite", "Three.js", "GSAP", "Zustand"],
     demo: "https://maison-five-zeta.vercel.app/",
     github: "https://github.com/mohsen-goli/maison",
